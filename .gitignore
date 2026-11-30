@@ -1,0 +1,7 @@
+# Build output
+/whoami
+
+# Local TLS material: certificates are provided at runtime (PVC), never committed
+*.key
+*.pem
+*.crt
